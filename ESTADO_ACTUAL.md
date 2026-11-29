@@ -1,5 +1,8 @@
 # Estado al 2026-11-15
 
+## 2026-11-28 · Paleta, envíos fijos y contexto
+OpenAI Codex Desktop añadió comandos de paleta y destinos, protegió el paquete pendiente y verificó la continuidad en búsquedas al cambiar el periodo o la competición. Pasaron 113 pruebas dirigidas y se probó el chat de texto real. El cliente independiente recibió un rechazo por escritor activo al preparar un chat fijo, sin iniciar un turno. Próximo paso: verificar la isla gráfica y la entrega real cuando se libere el chat. Gemma 4 12B sigue instalado y probado en conversación local. MiMo y GPT-OSS se retiraron tras la comparación. Informe local: Indicaciones/INFORME_PALETA_CODEX_Y_CONTEXTO.md.
+
 ## 2026-11-27 · Comparación local de modelos
 2026-11-27 · OpenAI Codex Desktop comparó Gemma 4 12B, MiMo 9B Q4 y GPT-OSS 20B en Ollama local. En 8K obtuvieron 19, 16 y 23 de 33 respectivamente; en 32K, 4, 2 y 4 de 6. GPT-OSS lideró coordinación y rechazó imágenes directas; Gemma mantuvo la mejor visión de la muestra. Se conservó la configuración y queda pendiente la decisión del usuario. Informe: Indicaciones/INFORME_COMPARACION_TRES_MODELOS_LOCALES.md.
 
