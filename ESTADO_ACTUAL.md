@@ -1,5 +1,8 @@
 # Estado al 2026-11-15
 
+## 2026-11-28 · Tamaño original de Viernes
+OpenAI Codex Desktop restauró las dimensiones del panel anterior. En la sesión de prueba de Windows se midieron 398 × 318 en el chat, 628 × 318 con tarjetas y 200 × 31 en la isla con Gemma local. Informe local: Indicaciones/INFORME_TAMANO_ORIGINAL_VIERNES.md.
+
 ## 2026-11-28 · Ajuste de simetría de la isla
 OpenAI Codex Desktop redujo el menú de opciones, uniformó el margen del panel, redibujó el interruptor y corrigió el recorte compacto. El panel real de Windows confirmó cuatro márgenes iguales y la simetría horizontal y vertical del recorte. Se comprobaron rótulos y selección con datos de prueba. Pasaron 66 pruebas dirigidas. Informe local: Indicaciones/INFORME_AJUSTE_SIMETRIA_ISLA.md.
 
