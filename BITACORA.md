@@ -145,3 +145,5 @@ OpenAI Codex Desktop implementó una sugerencia proactiva de agenda que requiere
 - 2026-11-28 · Menú flotante y tipografía del panel · OpenAI Codex Desktop ajustó el menú, conservó las tarjetas de música y verificó la geometría y selección en Windows. Pasaron 66 pruebas dirigidas. Informe local: Indicaciones/INFORME_MENU_FLOTANTE_Y_MUSICA.md.
 
 - 2026-11-28 · Ajuste de simetría de la isla · OpenAI Codex Desktop verificó el recorte simétrico, el menú compacto y los márgenes del panel. Pasaron 66 pruebas dirigidas. Informe local: Indicaciones/INFORME_AJUSTE_SIMETRIA_ISLA.md.
+
+- 2026-11-28 · Tamaño original de Viernes · OpenAI Codex Desktop restauró las dimensiones del panel anterior. En la sesión de prueba de Windows se midieron 398 × 318 en el chat, 628 × 318 con tarjetas y 200 × 31 en la isla con Gemma local. Informe local: Indicaciones/INFORME_TAMANO_ORIGINAL_VIERNES.md.
