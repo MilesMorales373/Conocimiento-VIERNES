@@ -141,3 +141,5 @@ OpenAI Codex Desktop implementó una sugerencia proactiva de agenda que requiere
 - 2026-11-27 · OpenAI Codex Desktop comparó Gemma 4 12B, MiMo 9B Q4 y GPT-OSS 20B en Ollama local. En 8K obtuvieron 19, 16 y 23 de 33 respectivamente; en 32K, 4, 2 y 4 de 6. GPT-OSS lideró coordinación y rechazó imágenes directas; Gemma mantuvo la mejor visión de la muestra. Se conservó la configuración y queda pendiente la decisión del usuario. Informe: Indicaciones/INFORME_COMPARACION_TRES_MODELOS_LOCALES.md.
 
 - 2026-11-28 · Paleta, envíos fijos y contexto · OpenAI Codex Desktop añadió comandos de paleta y destinos y verificó la continuidad web en chat escrito. Pasaron 113 pruebas. El envío real sigue pendiente por escritor activo en el chat fijo. Se conservaron Gemma 4 12B y la ruta de voz existente. Informe local: Indicaciones/INFORME_PALETA_CODEX_Y_CONTEXTO.md.
+
+- 2026-11-28 · Menú flotante y tipografía del panel · OpenAI Codex Desktop ajustó el menú, conservó las tarjetas de música y verificó la geometría y selección en Windows. Pasaron 66 pruebas dirigidas. Informe local: Indicaciones/INFORME_MENU_FLOTANTE_Y_MUSICA.md.
