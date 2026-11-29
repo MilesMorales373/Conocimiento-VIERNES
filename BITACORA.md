@@ -143,3 +143,5 @@ OpenAI Codex Desktop implementó una sugerencia proactiva de agenda que requiere
 - 2026-11-28 · Paleta, envíos fijos y contexto · OpenAI Codex Desktop añadió comandos de paleta y destinos y verificó la continuidad web en chat escrito. Pasaron 113 pruebas. El envío real sigue pendiente por escritor activo en el chat fijo. Se conservaron Gemma 4 12B y la ruta de voz existente. Informe local: Indicaciones/INFORME_PALETA_CODEX_Y_CONTEXTO.md.
 
 - 2026-11-28 · Menú flotante y tipografía del panel · OpenAI Codex Desktop ajustó el menú, conservó las tarjetas de música y verificó la geometría y selección en Windows. Pasaron 66 pruebas dirigidas. Informe local: Indicaciones/INFORME_MENU_FLOTANTE_Y_MUSICA.md.
+
+- 2026-11-28 · Ajuste de simetría de la isla · OpenAI Codex Desktop verificó el recorte simétrico, el menú compacto y los márgenes del panel. Pasaron 66 pruebas dirigidas. Informe local: Indicaciones/INFORME_AJUSTE_SIMETRIA_ISLA.md.
