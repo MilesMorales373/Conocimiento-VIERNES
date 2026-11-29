@@ -1,5 +1,8 @@
 # Estado al 2026-11-15
 
+## 2026-11-29 · Telegram y cápsula nativa
+OpenAI Codex Desktop recuperó la sincronización de Aula Virtual con Telegram. Brave habitual quedó como respaldo y se ejecutaron la lectura programada, la sincronización del Worker y una entrega al chat vinculado. La cápsula nativa independiente pasó ocho ciclos de Windows. Pasaron 61 pruebas dirigidas y 12 del Worker. La auditoría integrada de 285 pruebas tuvo 20 fallos y 30 errores. Informe local: Indicaciones/INFORME_AGENDA_Y_SUPERFICIE_ISLA.md.
+
 ## 2026-11-29 · Isla, continuidad visual y cierre
 OpenAI Codex Desktop corrigió el marco residual de la isla, incorporó seguimiento de preguntas visuales y reconoció la variante de cierre masivo. En Windows se verificaron las cuatro esquinas tras contraer y un marcador sobre una etiqueta real. La localización puntual del mapa sin etiquetas sigue pendiente; la estimación de Gemma fue rechazada. Pasaron 19 pruebas dirigidas. Informe local: Indicaciones/INFORME_CONTEXTO_MARCADOR_ISLA.md.
 
