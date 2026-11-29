@@ -1,5 +1,8 @@
 # Estado al 2026-11-15
 
+## 2026-11-28 · Menú flotante y tipografía del panel
+OpenAI Codex Desktop implementó un menú sobre el chat con botón de tres rayas, etiquetas cortas de monitor y el campo de entrada accesible. La paleta de música conservó la posición y selección de sus tarjetas con ajustes tipográficos. Pasaron 66 pruebas dirigidas. Se verificaron apertura, cierre, geometría y selección en el panel gráfico de prueba de Windows. La comprobación no reproduce audio. Informe local: Indicaciones/INFORME_MENU_FLOTANTE_Y_MUSICA.md.
+
 ## 2026-11-28 · Paleta, envíos fijos y contexto
 OpenAI Codex Desktop añadió comandos de paleta y destinos, protegió el paquete pendiente y verificó la continuidad en búsquedas al cambiar el periodo o la competición. Pasaron 113 pruebas dirigidas y se probó el chat de texto real. El cliente independiente recibió un rechazo por escritor activo al preparar un chat fijo, sin iniciar un turno. Próximo paso: verificar la isla gráfica y la entrega real cuando se libere el chat. Gemma 4 12B sigue instalado y probado en conversación local. MiMo y GPT-OSS se retiraron tras la comparación. Informe local: Indicaciones/INFORME_PALETA_CODEX_Y_CONTEXTO.md.
 
