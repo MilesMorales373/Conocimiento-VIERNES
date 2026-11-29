@@ -1,5 +1,8 @@
 # Estado al 2026-11-15
 
+## 2026-11-29 · Interlineado y títulos de Viernes
+OpenAI Codex Desktop aumentó los rótulos de estado y proveedor, rotuló Gemma Local en la cápsula, igualó los encabezados de música y Codex con Viernes y agregó interlineado al chat. La prueba nativa comprobó mensajes progresivos, paletas y dimensiones originales. Pasaron 21 pruebas dirigidas y ocho ciclos de la cápsula. Informe local: Indicaciones/INFORME_INTERLINEADO_VIERNES.md.
+
 ## 2026-11-29 · Tipografía de Viernes
 OpenAI Codex Desktop aplicó Times New Roman al texto de la interfaz y conservó las fuentes de los títulos de Viernes, canciones y Codex. La comprobación nativa validó las fuentes y las dimensiones originales. Pasaron 21 pruebas dirigidas y ocho ciclos de la cápsula. Informe local: Indicaciones/INFORME_TIPOGRAFIA_VIERNES.md.
 
