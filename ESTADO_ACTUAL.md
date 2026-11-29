@@ -1,5 +1,8 @@
 # Estado al 2026-11-15
 
+## 2026-11-29 · Alias de Cider
+OpenAI Codex Desktop añadió dos variantes fonéticas de Cider al diccionario de aplicaciones y órdenes musicales. Whisper Turbo reprodujo una confusión en audio sintético. Pasaron 39 pruebas dirigidas. Informe local: Indicaciones/INFORME_ALIAS_CIDER.md.
+
 ## 2026-11-29 · Interlineado y títulos de Viernes
 OpenAI Codex Desktop aumentó los rótulos de estado y proveedor, rotuló Gemma Local en la cápsula, igualó los encabezados de música y Codex con Viernes y agregó interlineado al chat. La prueba nativa comprobó mensajes progresivos, paletas y dimensiones originales. Pasaron 21 pruebas dirigidas y ocho ciclos de la cápsula. Informe local: Indicaciones/INFORME_INTERLINEADO_VIERNES.md.
 
