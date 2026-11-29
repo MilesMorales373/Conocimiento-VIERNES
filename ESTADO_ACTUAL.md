@@ -1,7 +1,7 @@
 # Estado al 2026-11-15
 
 ## 2026-11-29 · Tarjeta de opciones ampliada
-OpenAI Codex Desktop amplió la tarjeta y la superpuso a la barra de escritura hasta su borde inferior, trasladó Gaming, retiró minimizar y redujo el icono de menú. En Windows se verificó la alineación, se mantuvieron 398 × 318 y se comprobaron los dos eventos de Gaming. Pasaron 21 pruebas dirigidas y ocho ciclos de la cápsula. Informe local: Indicaciones/INFORME_TARJETA_OPCIONES_AMPLIA.md.
+OpenAI Codex Desktop conservó los 210 píxeles de ancho de la tarjeta, aumentó su texto a 13 píxeles y extendió su altura sobre la barra de escritura, trasladó Gaming, retiró minimizar y redujo el icono de menú. En Windows se verificó la alineación, se mantuvieron 398 × 318 y se comprobaron los dos eventos de Gaming. Pasaron 21 pruebas dirigidas y ocho ciclos de la cápsula. Informe local: Indicaciones/INFORME_TARJETA_OPCIONES_AMPLIA.md.
 
 ## 2026-11-29 · Telegram y cápsula nativa
 OpenAI Codex Desktop recuperó la sincronización de Aula Virtual con Telegram. Brave habitual quedó como respaldo y se ejecutaron la lectura programada, la sincronización del Worker y una entrega al chat vinculado. La cápsula nativa independiente pasó ocho ciclos de Windows. Pasaron 61 pruebas dirigidas y 12 del Worker. La auditoría integrada de 285 pruebas tuvo 20 fallos y 30 errores. Informe local: Indicaciones/INFORME_AGENDA_Y_SUPERFICIE_ISLA.md.
