@@ -1,5 +1,8 @@
 # Estado al 2026-11-15
 
+## 2026-11-29 · Tipografía de Viernes
+OpenAI Codex Desktop aplicó Times New Roman al texto de la interfaz y conservó las fuentes de los títulos de Viernes, canciones y Codex. La comprobación nativa validó las fuentes y las dimensiones originales. Pasaron 21 pruebas dirigidas y ocho ciclos de la cápsula. Informe local: Indicaciones/INFORME_TIPOGRAFIA_VIERNES.md.
+
 ## 2026-11-29 · Tarjeta de opciones ampliada
 OpenAI Codex Desktop conservó los 210 píxeles de ancho de la tarjeta, uniformó el texto a 14 píxeles y los iconos a 18, separó las filas y restauró la lista vertical de pantallas y extendió su altura sobre la barra de escritura, trasladó Gaming, retiró minimizar y redujo el icono de menú. En Windows se verificó la alineación, se mantuvieron 398 × 318 y se comprobaron los dos eventos de Gaming. Pasaron 21 pruebas dirigidas y ocho ciclos de la cápsula. Informe local: Indicaciones/INFORME_TARJETA_OPCIONES_AMPLIA.md.
 
