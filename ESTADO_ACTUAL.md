@@ -1,5 +1,8 @@
 # Estado al 2026-11-15
 
+## 2026-11-29 · Isla, continuidad visual y cierre
+OpenAI Codex Desktop corrigió el marco residual de la isla, incorporó seguimiento de preguntas visuales y reconoció la variante de cierre masivo. En Windows se verificaron las cuatro esquinas tras contraer y un marcador sobre una etiqueta real. La localización puntual del mapa sin etiquetas sigue pendiente; la estimación de Gemma fue rechazada. Pasaron 19 pruebas dirigidas. Informe local: Indicaciones/INFORME_CONTEXTO_MARCADOR_ISLA.md.
+
 ## 2026-11-28 · Curvas suaves de la isla
 OpenAI Codex Desktop implementó transparencia por píxel en la isla compacta. Prueba real sobre dos fondos y apertura mediante clic confirmadas. Isla con Gemma local de 200 × 31 y chat de 398 × 318. Otras escalas de pantalla quedan pendientes.
 
