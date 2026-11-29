@@ -1,5 +1,8 @@
 # Estado al 2026-11-15
 
+## 2026-11-28 · Ajuste de simetría de la isla
+OpenAI Codex Desktop redujo el menú de opciones, uniformó el margen del panel, redibujó el interruptor y corrigió el recorte compacto. El panel real de Windows confirmó cuatro márgenes iguales y la simetría horizontal y vertical del recorte. Se comprobaron rótulos y selección con datos de prueba. Pasaron 66 pruebas dirigidas. Informe local: Indicaciones/INFORME_AJUSTE_SIMETRIA_ISLA.md.
+
 ## 2026-11-28 · Menú flotante y tipografía del panel
 OpenAI Codex Desktop implementó un menú sobre el chat con botón de tres rayas, etiquetas cortas de monitor y el campo de entrada accesible. La paleta de música conservó la posición y selección de sus tarjetas con ajustes tipográficos. Pasaron 66 pruebas dirigidas. Se verificaron apertura, cierre, geometría y selección en el panel gráfico de prueba de Windows. La comprobación no reproduce audio. Informe local: Indicaciones/INFORME_MENU_FLOTANTE_Y_MUSICA.md.
 
