@@ -1,5 +1,8 @@
 # Estado al 2026-11-15
 
+## 2026-11-29 · Actualización en cinco etapas
+OpenAI Codex Desktop integró continuidad visual, radar adaptativo, corrección de nombres y búsquedas contextuales. Pasaron 43 pruebas dirigidas. Una prueba real de Windows y Gemma respondió Nevada y mostró un radar de 92 píxeles sin quitar foco ni capturar el clic. Se midió la recopilación web de tres consultas y se recuperaron candidatos para cuatro nombres. Quedan pendientes la verificación acústica, los recuadros del mapa y horarios que el portal no expone. Informe local: Indicaciones/INFORME_CINCO_ETAPAS.md.
+
 ## 2026-11-29 · Variantes de pantalla
 OpenAI Codex Desktop añadió variantes dictadas y ordinales para mover la isla entre pantallas. Ocho frases verificadas en el intérprete. Informe local: Indicaciones/INFORME_VARIANTES_PANTALLA.md.
 
