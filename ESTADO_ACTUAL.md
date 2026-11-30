@@ -1,5 +1,8 @@
 # Estado al 2026-11-15
 
+## 2026-11-29 · Corrección de mapas y voz
+OpenAI Codex Desktop corrigió el OCR de capitales estatales, la confirmación del radar y la locución por respuesta completa. Los casos South Carolina, Guayas, Kansas y Alaska mostraron el radar en Windows con las capturas de referencia. Pasaron 60 regresiones. Falta la prueba física de voz y comprobar otras proyecciones de mapas. Informe local: Indicaciones/INFORME_CORRECCION_MAPAS_VOZ.md.
+
 ## 2026-11-29 · Actualización en cinco etapas
 OpenAI Codex Desktop integró continuidad visual, radar adaptativo, corrección de nombres y búsquedas contextuales. Pasaron 43 pruebas dirigidas. Una prueba real de Windows y Gemma respondió Nevada y mostró un radar de 92 píxeles sin quitar foco ni capturar el clic. Se midió la recopilación web de tres consultas y se recuperaron candidatos para cuatro nombres. Quedan pendientes la verificación acústica, los recuadros del mapa y horarios que el portal no expone. Informe local: Indicaciones/INFORME_CINCO_ETAPAS.md.
 
