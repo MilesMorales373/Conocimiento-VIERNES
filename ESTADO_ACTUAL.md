@@ -1,5 +1,8 @@
 # Estado al 2026-11-15
 
+## 2026-11-29 · Variantes de pantalla
+OpenAI Codex Desktop añadió variantes dictadas y ordinales para mover la isla entre pantallas. Ocho frases verificadas en el intérprete. Informe local: Indicaciones/INFORME_VARIANTES_PANTALLA.md.
+
 ## 2026-11-29 · Orientación visual y matemáticas
 OpenAI Codex Desktop reforzó el marcador de escritorio y añadió Markdown y MathJax local a Viernes. Una orden completa con Gemma local mostró el círculo sobre la región correcta en una ventana Windows de prueba. Se verificó también una etiqueta de escritorio y se compusieron ecuaciones en el chat sin perder su código para copiar. Pasaron 26 pruebas dirigidas. Otras escalas, proyecciones y voz en vivo siguen pendientes. Informe local: Indicaciones/INFORME_MARCADOR_Y_MATEMATICAS.md.
 
