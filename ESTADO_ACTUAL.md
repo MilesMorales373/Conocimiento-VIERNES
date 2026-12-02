@@ -1,5 +1,8 @@
 # Estado al 2026-11-15
 
+## 2026-12-01 · Selección de playlists de Cider
+OpenAI Codex Desktop unificó la selección de playlists por nombre y número y corrigió la validación de las pistas sin artista. Se confirmó reproducción en el chat de texto con Cider real. Pendiente la prueba por voz. Informe local: Indicaciones/INFORME_PLAYLIST_NOMBRE_NUMERO.md.
+
 ## 2026-12-01 · Reconocimiento visual y radar
 OpenAI Codex Desktop corrigió el enrutamiento de objetivos explícitos, monitores ordinales, OCR ampliado y la comprobación geométrica de Gemma. Pasaron 14 órdenes reales, incluyendo botones en ambos monitores, texto renderizado, portada, dibujos sin texto, objetos ausentes y un mapa de capitales. Pasaron 103 regresiones dirigidas. Pendientes: voz y generalización a otros mapas mudos. Informe local: Indicaciones/INFORME_CORRECCION_RECONOCIMIENTO_VISUAL.md.
 
