@@ -1,5 +1,8 @@
 # Estado al 2026-11-15
 
+## 2026-12-01 · Visión local en todos los modos
+OpenAI Codex Desktop dejó Gemma y las herramientas de escritorio locales a cargo de las capturas, cuestionarios y marcadores, incluso cuando el modo de texto es remoto. Gaming libera Ollama al terminar la orden visual. La búsqueda pública conserva el proveedor de texto seleccionado. Se verificó la lectura del monitor en dos modos, un radar real con cero consultas de IA y dos búsquedas reales con Gemma y Groq. Pasaron 108 pruebas dirigidas. Queda por medir la síntesis real con DeepSeek y otros tipos de objetivo. Informe local: Indicaciones/INFORME_VISION_LOCAL_Y_BUSQUEDA_POR_MODO.md.
+
 ## 2026-11-29 · Corrección de mapas y voz
 OpenAI Codex Desktop corrigió el OCR de capitales estatales, la confirmación del radar y la locución por respuesta completa. Los casos South Carolina, Guayas, Kansas y Alaska mostraron el radar en Windows con las capturas de referencia. Pasaron 60 regresiones. Falta la prueba física de voz y comprobar otras proyecciones de mapas. Informe local: Indicaciones/INFORME_CORRECCION_MAPAS_VOZ.md.
 
