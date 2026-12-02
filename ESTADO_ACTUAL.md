@@ -1,5 +1,8 @@
 # Estado al 2026-11-15
 
+## 2026-12-01 · Reconocimiento visual y radar
+OpenAI Codex Desktop corrigió el enrutamiento de objetivos explícitos, monitores ordinales, OCR ampliado y la comprobación geométrica de Gemma. Pasaron 14 órdenes reales, incluyendo botones en ambos monitores, texto renderizado, portada, dibujos sin texto, objetos ausentes y un mapa de capitales. Pasaron 103 regresiones dirigidas. Pendientes: voz y generalización a otros mapas mudos. Informe local: Indicaciones/INFORME_CORRECCION_RECONOCIMIENTO_VISUAL.md.
+
 ## 2026-12-01 · Visión local en todos los modos
 OpenAI Codex Desktop dejó Gemma y las herramientas de escritorio locales a cargo de las capturas, cuestionarios y marcadores, incluso cuando el modo de texto es remoto. Gaming libera Ollama al terminar la orden visual. La búsqueda pública conserva el proveedor de texto seleccionado. Se verificó la lectura del monitor en dos modos, un radar real con cero consultas de IA y dos búsquedas reales con Gemma y Groq. Pasaron 108 pruebas dirigidas. Queda por medir la síntesis real con DeepSeek y otros tipos de objetivo. Informe local: Indicaciones/INFORME_VISION_LOCAL_Y_BUSQUEDA_POR_MODO.md.
 
