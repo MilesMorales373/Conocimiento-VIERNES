@@ -1,5 +1,8 @@
 # Estado al 2026-11-15
 
+## 2026-12-03 · Checkout superpuesto
+OpenAI Codex Desktop ajustó la portada e integró el checkout superpuesto con seguimiento firmado. Prueba en navegador del correo y aviso en la misma pestaña, y prueba HTTP de confirmación tras cotejo. Quedan las cuentas reales y la entrega por correo. Informe local: Indicaciones/INFORME_WEB_MODAL.md.
+
 ## 2026-12-03 · Checkout y web comercial
 OpenAI Codex Desktop incorporó el rediseño de perfiles, guías y Legal, además del checkout con revisión del correo y tres canales configurables. Pruebas de navegador y HTTP local aprobadas. Quedan cuentas comerciales, cobros reales, entrega por Drive y despliegue. Informe local: Indicaciones/INFORME_WEB_CHECKOUT.md.
 
