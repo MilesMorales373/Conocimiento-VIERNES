@@ -1,5 +1,8 @@
 # Estado al 2026-11-15
 
+## 2026-12-03 · Continuidad de audio y latencia
+OpenAI Codex Desktop mantuvo la protección de Cider durante el cálculo, ajustó el margen de escucha y redujo el tiempo de síntesis inicial. Cider y salida de Windows verificados con ensayos controlados; 58 pruebas dirigidas pasaron. Captura física pendiente. Informe local: Indicaciones/INFORME_AUDIO_TURNO_Y_PRIMER_FRAGMENTO.md.
+
 ## 2026-12-03 · Portada comercial
 OpenAI Codex Desktop incorporó la portada comercial con demo ilustrativa, espacios para videos y acceso al piloto local. Se verificó el formulario en navegador y la prueba HTTP. Quedan videos y vista alojada. Informe local: Indicaciones/INFORME_WEB_COMERCIAL_VIERNES.md.
 
