@@ -1,5 +1,8 @@
 # Estado al 2026-11-15
 
+## 2026-12-02 · Búsquedas generales y latencia de voz
+OpenAI Codex Desktop unificó el orden de respuestas en búsquedas rápidas e investigaciones, mantuvo las fuentes en el texto y limitó la espera de atenuación de voz. Verificó búsquedas en tres temas con Gemma local, 120 pruebas dirigidas y medición antes/después al dispositivo de Windows. Con ausencia de confirmación inyectada, el inicio bajó de unos 3,4 s a 1,9 s. Pendiente medir el arranque frío y música activa con interrupciones habladas. Informe local: Indicaciones/INFORME_BUSQUEDA_GENERAL_Y_LATENCIA_VOZ.md.
+
 ## 2026-12-02 · Marcadores, Ollama y voz
 OpenAI Codex Desktop eliminó los recortes de narración de investigaciones y Gaming, conservó fuentes solo en el chat y agregó un reintento local acotado ante HTTP 500 de Ollama. Se verificaron consulta real, marcador y goles contra la ficha oficial, y salida completa en el dispositivo de Windows con micrófono activo. Sigue pendiente reproducir el corte intermitente y comprobar la audibilidad física. Informe local: Indicaciones/INFORME_OLLAMA_MARCADOR_Y_LECTURA.md.
 
