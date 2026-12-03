@@ -1,5 +1,8 @@
 # Estado al 2026-11-15
 
+## 2026-12-02 · Desplazamiento de Opciones
+OpenAI Codex Desktop agregó desplazamiento invisible a la tarjeta de Opciones. Una prueba en dos paneles reales comprobó geometría de las filas, rueda y foco por teclado hasta Cerrar Viernes. Informe local: Indicaciones/INFORME_SCROLL_OPCIONES.md.
+
 ## 2026-12-02 · Selector de micrófono
 OpenAI Codex Desktop incorporó un selector de micrófono con prueba de la llamada antes de guardar, preferencia local y retorno a la entrada habitual si falla la externa. El panel real envió la selección y el servicio de voz abrió entrada interna, externa y nuevamente interna sin cambiar el predeterminado de Windows. Pasaron 63 pruebas dirigidas. Falta validar activación e interrupción con voz humana y reconexión física. Informe local: Indicaciones/INFORME_SELECTOR_MICROFONO.md.
 
