@@ -1,5 +1,8 @@
 # Estado al 2026-11-15
 
+## 2026-12-03 · Checkout y web comercial
+OpenAI Codex Desktop incorporó el rediseño de perfiles, guías y Legal, además del checkout con revisión del correo y tres canales configurables. Pruebas de navegador y HTTP local aprobadas. Quedan cuentas comerciales, cobros reales, entrega por Drive y despliegue. Informe local: Indicaciones/INFORME_WEB_CHECKOUT.md.
+
 ## 2026-12-03 · Web de la beta
 OpenAI Codex Desktop incorporó el diseño claro de la beta, guías, comprobador de perfiles y buzón local. Verificados en navegador el comprobador y el formulario. Pendiente despliegue. Informe local: Indicaciones/INFORME_WEB_BETA_Y_GUIAS.md.
 
