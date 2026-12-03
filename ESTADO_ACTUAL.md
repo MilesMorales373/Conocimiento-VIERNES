@@ -1,5 +1,8 @@
 # Estado al 2026-11-15
 
+## 2026-12-03 · Piloto comercial local
+OpenAI Codex Desktop incorporó el piloto comercial local con importe fijo en servidor, cotejo manual y registro de entrega. Prueba HTTP local verificada; publicación, transacción y Drive reales pendientes. Informe local: Indicaciones/INFORME_PILOTO_COMERCIAL.md.
+
 ## 2026-12-03 · Plan web comercial
 OpenAI Codex Desktop preparó dos planes locales para la web comercial y el flujo seguro de pagos y entregas. Planificación completa; implementación y piloto pendientes. El plan local presenta el radar en afinación, registra el precio aprobado para el piloto y recoge controles para limitar la exposición de servicios.
 
