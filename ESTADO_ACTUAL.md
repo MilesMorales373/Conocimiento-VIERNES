@@ -1,7 +1,7 @@
 # Estado al 2026-11-15
 
 ## 2026-12-03 · Plan web comercial
-OpenAI Codex Desktop preparó dos planes locales para la web comercial y el flujo seguro de pagos y entregas. Planificación completa; implementación y piloto pendientes. El plan local presenta el radar en afinación y documenta una propuesta de precio por validar.
+OpenAI Codex Desktop preparó dos planes locales para la web comercial y el flujo seguro de pagos y entregas. Planificación completa; implementación y piloto pendientes. El plan local presenta el radar en afinación, registra el precio aprobado para el piloto y recoge controles para limitar la exposición de servicios.
 
 ## 2026-12-03 · Tono conversacional
 OpenAI Codex Desktop incorporó tono conversacional adaptado al contexto en los modos local y API. Probado con el Ollama local real y con pruebas de rutas. Informe local: Indicaciones/INFORME_TONO_CONVERSACIONAL.md.
