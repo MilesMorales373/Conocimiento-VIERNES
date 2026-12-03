@@ -1,5 +1,8 @@
 # Estado al 2026-11-15
 
+## 2026-12-02 · Gaming y respuesta hablada
+OpenAI Codex Desktop unificó las variantes para activar y apagar Gaming, conservó Local explícito frente a la detección de juegos y permitió Kokoro cuando la atenuación no se confirma. Se verificó escritura de audio en Windows, cancelación antes de la salida y 57 pruebas dirigidas. Falta dictado humano. Informe local: Indicaciones/INFORME_GAMING_Y_RESPUESTA_HABLADA.md.
+
 ## 2026-12-01 · Selección de playlists de Cider
 OpenAI Codex Desktop unificó la selección de playlists por nombre y número y corrigió la validación de las pistas sin artista. Se confirmó reproducción en el chat de texto con Cider real. Pendiente la prueba por voz. Informe local: Indicaciones/INFORME_PLAYLIST_NOMBRE_NUMERO.md.
 
