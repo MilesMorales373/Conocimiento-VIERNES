@@ -1,5 +1,8 @@
 # Estado al 2026-11-15
 
+## 2026-12-02 · Consultas básicas locales
+OpenAI Codex Desktop amplió datos directos a calendario relativo, batería, RAM, disco y aritmética básica. Se midieron 16 consultas reales del coordinador entre Automático y offline sin llamadas a modelos ni buscadores. Pasaron 50 pruebas dirigidas. Dos pruebas de música también fallaron con el respaldo anterior. Informe local: Indicaciones/INFORME_CONSULTAS_BASICAS_LOCALES.md.
+
 ## 2026-12-02 · Búsquedas generales y latencia de voz
 OpenAI Codex Desktop unificó el orden de respuestas en búsquedas rápidas e investigaciones, mantuvo las fuentes en el texto y limitó la espera de atenuación de voz. Verificó búsquedas en tres temas con Gemma local, 120 pruebas dirigidas y medición antes/después al dispositivo de Windows. Con ausencia de confirmación inyectada, el inicio bajó de unos 3,4 s a 1,9 s. Pendiente medir el arranque frío y música activa con interrupciones habladas. Informe local: Indicaciones/INFORME_BUSQUEDA_GENERAL_Y_LATENCIA_VOZ.md.
 
