@@ -1,5 +1,8 @@
 # Estado al 2026-11-15
 
+## 2026-12-02 · Marcadores, Ollama y voz
+OpenAI Codex Desktop eliminó los recortes de narración de investigaciones y Gaming, conservó fuentes solo en el chat y agregó un reintento local acotado ante HTTP 500 de Ollama. Se verificaron consulta real, marcador y goles contra la ficha oficial, y salida completa en el dispositivo de Windows con micrófono activo. Sigue pendiente reproducir el corte intermitente y comprobar la audibilidad física. Informe local: Indicaciones/INFORME_OLLAMA_MARCADOR_Y_LECTURA.md.
+
 ## 2026-12-02 · Gaming y respuesta hablada
 OpenAI Codex Desktop unificó las variantes para activar y apagar Gaming, conservó Local explícito frente a la detección de juegos y permitió Kokoro cuando la atenuación no se confirma. Se verificó escritura de audio en Windows, cancelación antes de la salida y 57 pruebas dirigidas. Falta dictado humano. Informe local: Indicaciones/INFORME_GAMING_Y_RESPUESTA_HABLADA.md.
 
