@@ -1,5 +1,8 @@
 # Estado al 2026-11-15
 
+## 2026-12-02 · Selección y edición del chat
+OpenAI Codex Desktop agregó selección continua entre burbujas y desplazamiento al borde. Ctrl+C copia la selección y el borrador admite Ctrl+Z y Ctrl+Y. Se retiró la copia por burbuja. El panel real verificó selección, navegación y teclas con el portapapeles interceptado para proteger el contenido del usuario. Informe local: Indicaciones/INFORME_COPIA_CONTINUA_CHAT.md.
+
 ## 2026-12-02 · Desplazamiento de Opciones
 OpenAI Codex Desktop agregó desplazamiento invisible a la tarjeta de Opciones. Una prueba en dos paneles reales comprobó geometría de las filas, rueda y foco por teclado hasta Cerrar Viernes. Informe local: Indicaciones/INFORME_SCROLL_OPCIONES.md.
 
