@@ -1,5 +1,8 @@
 # Estado al 2026-11-15
 
+## 2026-12-03 · Tono conversacional
+OpenAI Codex Desktop incorporó tono conversacional adaptado al contexto en los modos local y API. Probado con el Ollama local real y con pruebas de rutas. Informe local: Indicaciones/INFORME_TONO_CONVERSACIONAL.md.
+
 ## 2026-12-03 · Calendarios y contexto web
 OpenAI Codex Desktop ajustó búsqueda y seguimiento para conservar la entidad actual, reformular respuestas sin dato principal y buscar calendarios pertinentes. Verificó en una sesión real el cambio de equipo, el seguimiento abreviado y una corrección explícita; pasaron 58 pruebas dirigidas. Informe local: Indicaciones/INFORME_CALENDARIOS_Y_CONTEXTO_WEB.md.
 
