@@ -1,5 +1,8 @@
 # Estado al 2026-11-15
 
+## 2026-12-03 · iDreamer
+OpenAI Codex Desktop presentó iDreamer como marca web y Viernes como producto. Ajustó contacto, promoción, visor de fotos y checkout. Pruebas HTTP y de navegador locales. Informe local: Indicaciones/INFORME_WEB_IDREAMER.md.
+
 ## 2026-12-03 · Checkout superpuesto
 OpenAI Codex Desktop ajustó la portada e integró el checkout superpuesto con seguimiento firmado. Prueba en navegador del correo y aviso en la misma pestaña, y prueba HTTP de confirmación tras cotejo. Quedan las cuentas reales y la entrega por correo. Informe local: Indicaciones/INFORME_WEB_MODAL.md.
 
