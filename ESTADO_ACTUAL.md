@@ -1,5 +1,8 @@
 # Estado al 2026-11-15
 
+## 2026-12-03 · Calendarios y contexto web
+OpenAI Codex Desktop ajustó búsqueda y seguimiento para conservar la entidad actual, reformular respuestas sin dato principal y buscar calendarios pertinentes. Verificó en una sesión real el cambio de equipo, el seguimiento abreviado y una corrección explícita; pasaron 58 pruebas dirigidas. Informe local: Indicaciones/INFORME_CALENDARIOS_Y_CONTEXTO_WEB.md.
+
 ## 2026-12-02 · Diseño de la tarjeta Micrófono
 OpenAI Codex Desktop alineó la tarjeta Micrófono con el área del historial, reservó espacio para avisos y ocultó la barra de la lista. En Windows se comprobó la geometría, avisos de una y dos líneas, rueda, teclado y recorridos de Opciones y chat. Informe local: Indicaciones/INFORME_DISENO_TARJETA_MICROFONO.md.
 
