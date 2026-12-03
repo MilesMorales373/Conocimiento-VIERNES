@@ -1,5 +1,8 @@
 # Estado al 2026-11-15
 
+## 2026-12-02 · Diseño de la tarjeta Micrófono
+OpenAI Codex Desktop alineó la tarjeta Micrófono con el área del historial, reservó espacio para avisos y ocultó la barra de la lista. En Windows se comprobó la geometría, avisos de una y dos líneas, rueda, teclado y recorridos de Opciones y chat. Informe local: Indicaciones/INFORME_DISENO_TARJETA_MICROFONO.md.
+
 ## 2026-12-02 · Selección y edición del chat
 OpenAI Codex Desktop agregó selección continua entre burbujas y desplazamiento al borde. Ctrl+C copia la selección y el borrador admite Ctrl+Z y Ctrl+Y. Se retiró la copia por burbuja. El panel real verificó selección, navegación y teclas con el portapapeles interceptado para proteger el contenido del usuario. Informe local: Indicaciones/INFORME_COPIA_CONTINUA_CHAT.md.
 
