@@ -1,5 +1,8 @@
 # Estado al 2026-11-15
 
+## 2026-12-03 · Portada comercial
+OpenAI Codex Desktop incorporó la portada comercial con demo ilustrativa, espacios para videos y acceso al piloto local. Se verificó el formulario en navegador y la prueba HTTP. Quedan videos y vista alojada. Informe local: Indicaciones/INFORME_WEB_COMERCIAL_VIERNES.md.
+
 ## 2026-12-03 · Piloto comercial local
 OpenAI Codex Desktop incorporó el piloto comercial local con importe fijo en servidor, cotejo manual y registro de entrega. Prueba HTTP local verificada; publicación, transacción y Drive reales pendientes. Informe local: Indicaciones/INFORME_PILOTO_COMERCIAL.md.
 
