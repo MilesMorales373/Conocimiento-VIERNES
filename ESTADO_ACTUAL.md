@@ -1,5 +1,8 @@
 # Estado al 2026-11-15
 
+## 2026-12-02 · Selector de micrófono
+OpenAI Codex Desktop incorporó un selector de micrófono con prueba de la llamada antes de guardar, preferencia local y retorno a la entrada habitual si falla la externa. El panel real envió la selección y el servicio de voz abrió entrada interna, externa y nuevamente interna sin cambiar el predeterminado de Windows. Pasaron 63 pruebas dirigidas. Falta validar activación e interrupción con voz humana y reconexión física. Informe local: Indicaciones/INFORME_SELECTOR_MICROFONO.md.
+
 ## 2026-12-02 · Consultas básicas locales
 OpenAI Codex Desktop amplió datos directos a calendario relativo, batería, RAM, disco y aritmética básica. Se midieron 16 consultas reales del coordinador entre Automático y offline sin llamadas a modelos ni buscadores. Pasaron 50 pruebas dirigidas. Dos pruebas de música también fallaron con el respaldo anterior. Informe local: Indicaciones/INFORME_CONSULTAS_BASICAS_LOCALES.md.
 
