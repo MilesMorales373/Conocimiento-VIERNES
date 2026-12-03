@@ -1,5 +1,8 @@
 # Estado al 2026-11-15
 
+## 2026-12-03 · Web de la beta
+OpenAI Codex Desktop incorporó el diseño claro de la beta, guías, comprobador de perfiles y buzón local. Verificados en navegador el comprobador y el formulario. Pendiente despliegue. Informe local: Indicaciones/INFORME_WEB_BETA_Y_GUIAS.md.
+
 ## 2026-12-03 · Continuidad de audio y latencia
 OpenAI Codex Desktop mantuvo la protección de Cider durante el cálculo, ajustó el margen de escucha y redujo el tiempo de síntesis inicial. Cider y salida de Windows verificados con ensayos controlados; 58 pruebas dirigidas pasaron. Captura física pendiente. Informe local: Indicaciones/INFORME_AUDIO_TURNO_Y_PRIMER_FRAGMENTO.md.
 
